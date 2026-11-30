@@ -1,17 +1,6 @@
 {
-  "builtAt": "2026-11-29",
+  "builtAt": "2026-11-30",
   "elections": [
-    {
-      "iso3": "ESP",
-      "name": "España",
-      "date": "2026-11-29",
-      "dateStatus": "confirmada",
-      "type": "Generales (anticipadas)",
-      "whatIsElected": "Congreso y Senado",
-      "source": "Ministerio del Interior",
-      "sourceUrl": "https://www.interior.gob.es/opencms/es/detalle/articulo/Interior-presenta-la-web-y-el-logo-oficiales-de-las-elecciones-generales-del-29-de-noviembre/",
-      "checkedAt": "2026-11-20"
-    },
     {
       "iso3": "SOM",
       "name": "Somalia",
