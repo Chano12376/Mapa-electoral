@@ -1,17 +1,6 @@
 {
-  "builtAt": "2026-11-30",
+  "builtAt": "2026-12-02",
   "elections": [
-    {
-      "iso3": "SOM",
-      "name": "Somalia",
-      "date": "2026-12-01",
-      "dateStatus": "prevista",
-      "type": "Presidenciales e indirectas",
-      "whatIsElected": "Presidente (electo por el Parlamento Federal)",
-      "source": "Comisión Electoral Nacional Independiente de Somalia",
-      "sourceUrl": "https://niec.so",
-      "checkedAt": "2026-11-24"
-    },
     {
       "iso3": "GMB",
       "name": "Gambia",
