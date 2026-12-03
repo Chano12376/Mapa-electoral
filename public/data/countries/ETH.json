@@ -90,7 +90,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ETH",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -144,7 +144,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ETH",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -198,62 +198,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ETH",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
-    "unemployment": {
-      "indicator": "SL.UEM.TOTL.ZS",
-      "series": [
-        {
-          "year": 2015,
-          "value": 2.442
-        },
-        {
-          "year": 2016,
-          "value": 2.556
-        },
-        {
-          "year": 2017,
-          "value": 2.665
-        },
-        {
-          "year": 2018,
-          "value": 2.811
-        },
-        {
-          "year": 2019,
-          "value": 2.928
-        },
-        {
-          "year": 2020,
-          "value": 3.998
-        },
-        {
-          "year": 2021,
-          "value": 3.935
-        },
-        {
-          "year": 2022,
-          "value": 3.386
-        },
-        {
-          "year": 2023,
-          "value": 3.375
-        },
-        {
-          "year": 2024,
-          "value": 3.357
-        },
-        {
-          "year": 2025,
-          "value": 3.323
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ETH",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    }
+    "unemployment": null
   },
-  "builtAt": "2026-12-02"
+  "builtAt": "2026-12-03"
 }

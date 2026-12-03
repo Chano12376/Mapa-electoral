@@ -35,24 +35,8 @@
     "checkedAt": "2026-11-24"
   },
   "indicators": {
-    "gdpUsd": {
-      "indicator": "NY.GDP.MKTP.CD",
-      "series": [],
-      "lastYear": null,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ERI",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    },
-    "gdpGrowth": {
-      "indicator": "NY.GDP.MKTP.KD.ZG",
-      "series": [],
-      "lastYear": null,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ERI",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    },
+    "gdpUsd": null,
+    "gdpGrowth": null,
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
       "series": [],
@@ -60,7 +44,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ERI",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
@@ -114,8 +98,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ERI",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     }
   },
-  "builtAt": "2026-12-02"
+  "builtAt": "2026-12-03"
 }

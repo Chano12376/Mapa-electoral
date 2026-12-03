@@ -87,7 +87,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GHA",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -141,7 +141,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GHA",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -195,62 +195,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GHA",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
-    "unemployment": {
-      "indicator": "SL.UEM.TOTL.ZS",
-      "series": [
-        {
-          "year": 2015,
-          "value": 6.806
-        },
-        {
-          "year": 2016,
-          "value": 5.256
-        },
-        {
-          "year": 2017,
-          "value": 3.369
-        },
-        {
-          "year": 2018,
-          "value": 3.204
-        },
-        {
-          "year": 2019,
-          "value": 3.067
-        },
-        {
-          "year": 2020,
-          "value": 3.178
-        },
-        {
-          "year": 2021,
-          "value": 3.2
-        },
-        {
-          "year": 2022,
-          "value": 2.87
-        },
-        {
-          "year": 2023,
-          "value": 2.829
-        },
-        {
-          "year": 2024,
-          "value": 2.82
-        },
-        {
-          "year": 2025,
-          "value": 2.979
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GHA",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    }
+    "unemployment": null
   },
-  "builtAt": "2026-12-02"
+  "builtAt": "2026-12-03"
 }

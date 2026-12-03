@@ -93,7 +93,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CMR",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -147,7 +147,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CMR",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -201,62 +201,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CMR",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
-    "unemployment": {
-      "indicator": "SL.UEM.TOTL.ZS",
-      "series": [
-        {
-          "year": 2015,
-          "value": 3.518
-        },
-        {
-          "year": 2016,
-          "value": 3.529
-        },
-        {
-          "year": 2017,
-          "value": 3.573
-        },
-        {
-          "year": 2018,
-          "value": 3.608
-        },
-        {
-          "year": 2019,
-          "value": 3.632
-        },
-        {
-          "year": 2020,
-          "value": 3.881
-        },
-        {
-          "year": 2021,
-          "value": 3.976
-        },
-        {
-          "year": 2022,
-          "value": 3.646
-        },
-        {
-          "year": 2023,
-          "value": 3.607
-        },
-        {
-          "year": 2024,
-          "value": 3.603
-        },
-        {
-          "year": 2025,
-          "value": 3.602
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CMR",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    }
+    "unemployment": null
   },
-  "builtAt": "2026-12-02"
+  "builtAt": "2026-12-03"
 }

@@ -41,114 +41,8 @@
     "checkedAt": "2026-11-22"
   },
   "indicators": {
-    "gdpUsd": {
-      "indicator": "NY.GDP.MKTP.CD",
-      "series": [
-        {
-          "year": 2015,
-          "value": 293492370193.166
-        },
-        {
-          "year": 2016,
-          "value": 282720100286.228
-        },
-        {
-          "year": 2017,
-          "value": 311866875156.879
-        },
-        {
-          "year": 2018,
-          "value": 334198218098.276
-        },
-        {
-          "year": 2019,
-          "value": 323031701192.84
-        },
-        {
-          "year": 2020,
-          "value": 270348342541.465
-        },
-        {
-          "year": 2021,
-          "value": 318524633225.395
-        },
-        {
-          "year": 2022,
-          "value": 345632492851.448
-        },
-        {
-          "year": 2023,
-          "value": 366901643683.302
-        },
-        {
-          "year": 2024,
-          "value": 420504033143.211
-        },
-        {
-          "year": 2025,
-          "value": 457410034202.523
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=COL",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    },
-    "gdpGrowth": {
-      "indicator": "NY.GDP.MKTP.KD.ZG",
-      "series": [
-        {
-          "year": 2015,
-          "value": 2.95590137527523
-        },
-        {
-          "year": 2016,
-          "value": 2.08738250162794
-        },
-        {
-          "year": 2017,
-          "value": 1.35936086788746
-        },
-        {
-          "year": 2018,
-          "value": 2.56432428277704
-        },
-        {
-          "year": 2019,
-          "value": 3.18685539245533
-        },
-        {
-          "year": 2020,
-          "value": -7.18591413760859
-        },
-        {
-          "year": 2021,
-          "value": 10.8011981904878
-        },
-        {
-          "year": 2022,
-          "value": 7.32827729427979
-        },
-        {
-          "year": 2023,
-          "value": 0.841819555752039
-        },
-        {
-          "year": 2024,
-          "value": 1.49330728771066
-        },
-        {
-          "year": 2025,
-          "value": 2.64201548985928
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=COL",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    },
+    "gdpUsd": null,
+    "gdpGrowth": null,
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
       "series": [
@@ -201,62 +95,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=COL",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
+      "retrievedAt": "2026-12-03"
     },
-    "unemployment": {
-      "indicator": "SL.UEM.TOTL.ZS",
-      "series": [
-        {
-          "year": 2015,
-          "value": 8.572
-        },
-        {
-          "year": 2016,
-          "value": 8.922
-        },
-        {
-          "year": 2017,
-          "value": 9.086
-        },
-        {
-          "year": 2018,
-          "value": 9.36
-        },
-        {
-          "year": 2019,
-          "value": 10.28
-        },
-        {
-          "year": 2020,
-          "value": 15.983
-        },
-        {
-          "year": 2021,
-          "value": 13.898
-        },
-        {
-          "year": 2022,
-          "value": 10.541
-        },
-        {
-          "year": 2023,
-          "value": 9.591
-        },
-        {
-          "year": 2024,
-          "value": 9.619
-        },
-        {
-          "year": 2025,
-          "value": 8.29
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=COL",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-02"
-    }
+    "unemployment": null
   },
-  "builtAt": "2026-12-02"
+  "builtAt": "2026-12-03"
 }
