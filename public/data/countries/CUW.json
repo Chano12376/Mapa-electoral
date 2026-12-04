@@ -35,7 +35,56 @@
     "checkedAt": "2026-11-24"
   },
   "indicators": {
-    "gdpUsd": null,
+    "gdpUsd": {
+      "indicator": "NY.GDP.MKTP.CD",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3058779217.87709
+        },
+        {
+          "year": 2016,
+          "value": 3024690167.59777
+        },
+        {
+          "year": 2017,
+          "value": 3033433240.22346
+        },
+        {
+          "year": 2018,
+          "value": 3046364804.46927
+        },
+        {
+          "year": 2019,
+          "value": 3026124134.07821
+        },
+        {
+          "year": 2020,
+          "value": 2534327597.76536
+        },
+        {
+          "year": 2021,
+          "value": 2739594357.5419
+        },
+        {
+          "year": 2022,
+          "value": 3075180837.98883
+        },
+        {
+          "year": 2023,
+          "value": 3281419329.60894
+        },
+        {
+          "year": 2024,
+          "value": 3561178212.2905
+        }
+      ],
+      "lastYear": 2024,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CUW",
+      "sourceLastUpdated": "2026-11-11",
+      "retrievedAt": "2026-12-04"
+    },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
       "series": [
@@ -84,7 +133,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CUW",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -114,9 +163,17 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CUW",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
-    "unemployment": null
+    "unemployment": {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "series": [],
+      "lastYear": null,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CUW",
+      "sourceLastUpdated": "2026-11-11",
+      "retrievedAt": "2026-12-04"
+    }
   },
-  "builtAt": "2026-12-03"
+  "builtAt": "2026-12-04"
 }

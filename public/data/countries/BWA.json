@@ -87,7 +87,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BWA",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -141,7 +141,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BWA",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -195,9 +195,62 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BWA",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-03"
+      "retrievedAt": "2026-12-04"
     },
-    "unemployment": null
+    "unemployment": {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 18.915
+        },
+        {
+          "year": 2016,
+          "value": 19.328
+        },
+        {
+          "year": 2017,
+          "value": 19.671
+        },
+        {
+          "year": 2018,
+          "value": 19.665
+        },
+        {
+          "year": 2019,
+          "value": 20.094
+        },
+        {
+          "year": 2020,
+          "value": 21.017
+        },
+        {
+          "year": 2021,
+          "value": 23.106
+        },
+        {
+          "year": 2022,
+          "value": 23.615
+        },
+        {
+          "year": 2023,
+          "value": 23.381
+        },
+        {
+          "year": 2024,
+          "value": 23.81
+        },
+        {
+          "year": 2025,
+          "value": 24.477
+        }
+      ],
+      "lastYear": 2025,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BWA",
+      "sourceLastUpdated": "2026-11-11",
+      "retrievedAt": "2026-12-04"
+    }
   },
-  "builtAt": "2026-12-03"
+  "builtAt": "2026-12-04"
 }
