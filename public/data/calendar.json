@@ -1,17 +1,6 @@
 {
-  "builtAt": "2026-12-04",
+  "builtAt": "2026-12-05",
   "elections": [
-    {
-      "iso3": "GMB",
-      "name": "Gambia",
-      "date": "2026-12-04",
-      "dateStatus": "prevista",
-      "type": "Presidenciales",
-      "whatIsElected": "Presidente de la República",
-      "source": "Independent Electoral Commission Gambia",
-      "sourceUrl": "https://www.iec.gm",
-      "checkedAt": "2026-11-24"
-    },
     {
       "iso3": "TUV",
       "name": "Tuvalu",
