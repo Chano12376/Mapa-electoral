@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05",
+  "builtAt": "2026-12-06",
   "elections": [
     {
       "iso3": "TUV",
@@ -461,6 +461,17 @@
       "whatIsElected": "Pratinidhi Sabha (275 escaños)",
       "source": "Comisión Electoral del Nepal",
       "sourceUrl": "https://www.election.gov.np",
+      "checkedAt": "2026-11-24"
+    },
+    {
+      "iso3": "DMA",
+      "name": "Dominica",
+      "date": "2027-12-06",
+      "dateStatus": "limite_legal",
+      "type": "Legislativas generales",
+      "whatIsElected": "Cámara de la Asamblea (21 escaños)",
+      "source": "Electoral Commission of Dominica",
+      "sourceUrl": "https://www.gov.dm",
       "checkedAt": "2026-11-24"
     }
   ]
