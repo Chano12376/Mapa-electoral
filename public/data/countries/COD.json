@@ -93,7 +93,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=COD",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-10"
+      "retrievedAt": "2026-12-12"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -147,26 +147,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=COD",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-10"
+      "retrievedAt": "2026-12-12"
     },
-    "inflation": {
-      "indicator": "FP.CPI.TOTL.ZG",
-      "series": [
-        {
-          "year": 2015,
-          "value": 0.74419899478147
-        },
-        {
-          "year": 2016,
-          "value": 2.88585107289988
-        }
-      ],
-      "lastYear": 2016,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=COD",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-10"
-    },
+    "inflation": null,
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
       "series": [
@@ -219,8 +202,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=COD",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-10"
+      "retrievedAt": "2026-12-12"
     }
   },
-  "builtAt": "2026-12-10"
+  "builtAt": "2026-12-12"
 }
