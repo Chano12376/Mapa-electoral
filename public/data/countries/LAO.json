@@ -93,7 +93,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LAO",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-15"
+      "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -147,7 +147,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LAO",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-15"
+      "retrievedAt": "2026-12-16"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -201,9 +201,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LAO",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-15"
+      "retrievedAt": "2026-12-16"
     },
     "unemployment": null
   },
-  "builtAt": "2026-12-15"
+  "builtAt": "2026-12-16"
 }
