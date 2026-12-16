@@ -68,11 +68,11 @@
         },
         {
           "year": 2022,
-          "value": 73919003212.1998
+          "value": 73919003209.9866
         },
         {
           "year": 2023,
-          "value": 80547146875.9526
+          "value": 80547146875.6624
         },
         {
           "year": 2024,
@@ -80,13 +80,13 @@
         },
         {
           "year": 2025,
-          "value": 114209905278.717
+          "value": 114209908310.227
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GHA",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -122,25 +122,25 @@
         },
         {
           "year": 2022,
-          "value": 3.80484978178042
+          "value": 3.80484980952164
         },
         {
           "year": 2023,
-          "value": 3.14009100080186
+          "value": 3.14009099763754
         },
         {
           "year": 2024,
-          "value": 5.84746854280382
+          "value": 5.84746849537289
         },
         {
           "year": 2025,
-          "value": 5.95441714756899
+          "value": 5.9544171575531
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GHA",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -194,7 +194,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GHA",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "unemployment": {
@@ -248,7 +248,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GHA",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     }
   },

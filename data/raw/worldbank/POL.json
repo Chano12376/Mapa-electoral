@@ -8,15 +8,15 @@
       },
       {
         "year": 2016,
-        "value": 473259623976.262
+        "value": 473259583969.643
       },
       {
         "year": 2017,
-        "value": 528356723263.073
+        "value": 528356676667.211
       },
       {
         "year": 2018,
-        "value": 594616632477.019
+        "value": 594616687350.017
       },
       {
         "year": 2019,
@@ -40,17 +40,17 @@
       },
       {
         "year": 2024,
-        "value": 917767106146.761
+        "value": 921811285056.307
       },
       {
         "year": 2025,
-        "value": 1035491784197.44
+        "value": 1041178199053.41
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=POL",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "gdpGrowth": {
@@ -94,17 +94,17 @@
       },
       {
         "year": 2024,
-        "value": 3.02841630700273
+        "value": 3.24870644955462
       },
       {
         "year": 2025,
-        "value": 3.5727250346774
+        "value": 3.8276172377935
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=POL",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "inflation": {
@@ -158,7 +158,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=POL",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "unemployment": {
@@ -212,7 +212,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=POL",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   }
 }

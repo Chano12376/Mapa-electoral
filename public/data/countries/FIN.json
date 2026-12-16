@@ -68,25 +68,25 @@
         },
         {
           "year": 2022,
-          "value": 280253099309.34
+          "value": 279762378643.97
         },
         {
           "year": 2023,
-          "value": 295191741637.26
+          "value": 294899799107.848
         },
         {
           "year": 2024,
-          "value": 298729432711.719
+          "value": 298900448825.781
         },
         {
           "year": 2025,
-          "value": 317039368819.607
+          "value": 318410038365.098
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FIN",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -122,25 +122,25 @@
         },
         {
           "year": 2022,
-          "value": 0.763041912763526
+          "value": 0.575451632724139
         },
         {
           "year": 2023,
-          "value": -1.28973484453397
+          "value": -1.21822913823434
         },
         {
           "year": 2024,
-          "value": 0.374566568538427
+          "value": 0.993820460428836
         },
         {
           "year": 2025,
-          "value": 0.173444509584499
+          "value": 0.842841033269124
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FIN",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -194,7 +194,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FIN",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "unemployment": {
@@ -248,7 +248,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FIN",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     }
   },

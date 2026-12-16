@@ -70,29 +70,29 @@
         },
         {
           "year": 2021,
-          "value": 348516647445.148
+          "value": 348854888741.458
         },
         {
           "year": 2022,
-          "value": 374890295666.694
+          "value": 375516083282.771
         },
         {
           "year": 2023,
-          "value": 336686348609.266
+          "value": 336986115220.927
         },
         {
           "year": 2024,
-          "value": 371747087751.306
+          "value": 372725338569.397
         },
         {
           "year": 2025,
-          "value": 407307214476.222
+          "value": 408629049469.252
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PAK",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -124,29 +124,29 @@
         },
         {
           "year": 2021,
-          "value": 6.51388575852702
+          "value": 6.57873941041036
         },
         {
           "year": 2022,
-          "value": 4.7781068690358
+          "value": 4.84013924040798
         },
         {
           "year": 2023,
-          "value": -0.414935997088406
+          "value": -0.52806800063064
         },
         {
           "year": 2024,
-          "value": 3.08176295579301
+          "value": 3.05592556737891
         },
         {
           "year": 2025,
-          "value": 3.69842668749033
+          "value": 3.74360407556371
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PAK",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -200,7 +200,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PAK",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "unemployment": {
@@ -254,7 +254,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PAK",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     }
   },

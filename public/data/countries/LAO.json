@@ -86,13 +86,13 @@
         },
         {
           "year": 2025,
-          "value": 18302970218.5902
+          "value": 18302970218.2848
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LAO",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -140,13 +140,13 @@
         },
         {
           "year": 2025,
-          "value": 4.53760564766725
+          "value": 4.82892256504223
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LAO",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -200,10 +200,63 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LAO",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
-    "unemployment": null
+    "unemployment": {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.006
+        },
+        {
+          "year": 2016,
+          "value": 2.634
+        },
+        {
+          "year": 2017,
+          "value": 3.268
+        },
+        {
+          "year": 2018,
+          "value": 2.897
+        },
+        {
+          "year": 2019,
+          "value": 2.531
+        },
+        {
+          "year": 2020,
+          "value": 2.349
+        },
+        {
+          "year": 2021,
+          "value": 2.08
+        },
+        {
+          "year": 2022,
+          "value": 1.209
+        },
+        {
+          "year": 2023,
+          "value": 1.186
+        },
+        {
+          "year": 2024,
+          "value": 1.174
+        },
+        {
+          "year": 2025,
+          "value": 1.187
+        }
+      ],
+      "lastYear": 2025,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LAO",
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-16"
+    }
   },
   "builtAt": "2026-12-16"
 }

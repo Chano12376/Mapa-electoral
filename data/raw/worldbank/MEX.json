@@ -4,15 +4,15 @@
     "series": [
       {
         "year": 2015,
-        "value": 1213294467653.78
+        "value": 1213294467843.08
       },
       {
         "year": 2016,
-        "value": 1112233497452.7
+        "value": 1112233497506.28
       },
       {
         "year": 2017,
-        "value": 1190721475853.16
+        "value": 1190721476064.51
       },
       {
         "year": 2018,
@@ -20,15 +20,15 @@
       },
       {
         "year": 2019,
-        "value": 1304106204006.27
+        "value": 1304106203798.63
       },
       {
         "year": 2020,
-        "value": 1121064767168.8
+        "value": 1121064767261.88
       },
       {
         "year": 2021,
-        "value": 1316569466833.94
+        "value": 1316569466784.61
       },
       {
         "year": 2022,
@@ -36,21 +36,21 @@
       },
       {
         "year": 2023,
-        "value": 1794410347718.25
+        "value": 1794672926259.26
       },
       {
         "year": 2024,
-        "value": 1830489311088.89
+        "value": 1834644075031.88
       },
       {
         "year": 2025,
-        "value": 1832641364775.52
+        "value": 1835039399229.88
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MEX",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "gdpGrowth": {

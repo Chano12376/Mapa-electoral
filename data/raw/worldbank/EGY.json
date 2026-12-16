@@ -36,21 +36,21 @@
       },
       {
         "year": 2023,
-        "value": 395926071447.591
+        "value": 395926075163.006
       },
       {
         "year": 2024,
-        "value": 389059910593.1
+        "value": 389059911003.566
       },
       {
         "year": 2025,
-        "value": 365254630179.737
+        "value": 365254631390.544
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=EGY",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "gdpGrowth": {
@@ -58,35 +58,35 @@
     "series": [
       {
         "year": 2015,
-        "value": 4.37201907781687
+        "value": 4.37201907790141
       },
       {
         "year": 2016,
-        "value": 4.34664345601914
+        "value": 4.34664345555447
       },
       {
         "year": 2017,
-        "value": 4.18122099961562
+        "value": 4.18122099994778
       },
       {
         "year": 2018,
-        "value": 5.33110861887155
+        "value": 5.3311086189448
       },
       {
         "year": 2019,
-        "value": 5.55209307084222
+        "value": 5.55209307156956
       },
       {
         "year": 2020,
-        "value": 3.55016483883115
+        "value": 3.55016483786838
       },
       {
         "year": 2021,
-        "value": 3.29064601193245
+        "value": 3.29064601202211
       },
       {
         "year": 2022,
-        "value": 6.58784560870467
+        "value": 6.58784560886967
       },
       {
         "year": 2023,
@@ -104,7 +104,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=EGY",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "inflation": {
@@ -212,7 +212,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=EGY",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   }
 }

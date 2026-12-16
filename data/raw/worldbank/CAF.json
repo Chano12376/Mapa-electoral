@@ -4,53 +4,53 @@
     "series": [
       {
         "year": 2015,
-        "value": 1695825714.19282
+        "value": 2480943805.68228
       },
       {
         "year": 2016,
-        "value": 1825018144.65595
+        "value": 2669949389.52781
       },
       {
         "year": 2017,
-        "value": 2072349972.6818
+        "value": 3031785990.6046
       },
       {
         "year": 2018,
-        "value": 2220979146.11241
+        "value": 3333138547.08207
       },
       {
         "year": 2019,
-        "value": 2221301351.43918
+        "value": 3333142672.9813
       },
       {
         "year": 2020,
-        "value": 2326720900.38047
+        "value": 3572072604.51025
       },
       {
         "year": 2021,
-        "value": 2516498412.46384
+        "value": 3876470855.28677
       },
       {
         "year": 2022,
-        "value": 2382618615.01694
+        "value": 3683437702.55847
       },
       {
         "year": 2023,
-        "value": 2555492085.94725
+        "value": 3944026222.87049
       },
       {
         "year": 2024,
-        "value": 2751494281.06887
+        "value": 4290398570.88164
       },
       {
         "year": 2025,
-        "value": 3066109226.40165
+        "value": 4816325530.55948
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CAF",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "gdpGrowth": {
@@ -58,53 +58,53 @@
     "series": [
       {
         "year": 2015,
-        "value": 4.33712103020231
+        "value": 4.33843267692231
       },
       {
         "year": 2016,
-        "value": 4.75031684122342
+        "value": 4.74952385273508
       },
       {
         "year": 2017,
-        "value": 4.52727821346231
+        "value": 4.52760781401764
       },
       {
         "year": 2018,
-        "value": 3.78944359275462
+        "value": 3.81984394976691
       },
       {
         "year": 2019,
-        "value": 3.09999999999999
+        "value": 2.97019306545255
       },
       {
         "year": 2020,
-        "value": 0.899999996857062
+        "value": 3.41006439059359
       },
       {
         "year": 2021,
-        "value": 0.982919996264229
+        "value": 3.4382905649409
       },
       {
         "year": 2022,
-        "value": 0.453901876447787
+        "value": 0.453950361855078
       },
       {
         "year": 2023,
-        "value": 0.69996840076054
+        "value": 0.69995505106526
       },
       {
         "year": 2024,
-        "value": 1.49999999847535
+        "value": 1.539626368523
       },
       {
         "year": 2025,
-        "value": 4.49950000393781
+        "value": 5.50926839167451
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CAF",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "inflation": {
@@ -140,25 +140,25 @@
       },
       {
         "year": 2022,
-        "value": 5.58316735183246
+        "value": 5.57941156698927
       },
       {
         "year": 2023,
-        "value": 2.97913852618936
+        "value": 2.9867337386609
       },
       {
         "year": 2024,
-        "value": 1.47733600718743
+        "value": 1.47357093559288
       },
       {
         "year": 2025,
-        "value": 1.00198012768088
+        "value": 1.00454995557559
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CAF",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "unemployment": {
@@ -212,7 +212,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CAF",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   }
 }

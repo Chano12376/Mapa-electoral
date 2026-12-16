@@ -58,53 +58,53 @@
     "series": [
       {
         "year": 2015,
-        "value": 6.16062877406682
+        "value": 6.17180011898877
       },
       {
         "year": 2016,
-        "value": 6.86711619644551
+        "value": 6.82393109855435
       },
       {
         "year": 2017,
-        "value": 6.72726996832438
+        "value": 6.29358862539891
       },
       {
         "year": 2018,
-        "value": 5.50267599384966
+        "value": 6.66592313594072
       },
       {
         "year": 2019,
-        "value": 5.79999999996723
+        "value": 6.47181488152117
       },
       {
         "year": 2020,
-        "value": 1.99196460647855
+        "value": 3.59345469842832
       },
       {
         "year": 2021,
-        "value": 4.32138429480482
+        "value": 4.87710632500342
       },
       {
         "year": 2022,
-        "value": 4.56600576430955
+        "value": 4.62202446011229
       },
       {
         "year": 2023,
-        "value": 5.06952353203394
+        "value": 5.29976203887783
       },
       {
         "year": 2024,
-        "value": 5.5263138305945
+        "value": 5.68329250985835
       },
       {
         "year": 2025,
-        "value": 5.85286828692739
+        "value": 5.94349490774924
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TZA",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "inflation": {
@@ -158,7 +158,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=TZA",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "unemployment": {
@@ -212,7 +212,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TZA",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   }
 }

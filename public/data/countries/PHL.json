@@ -40,53 +40,53 @@
       "series": [
         {
           "year": 2015,
-          "value": 306445871242.322
+          "value": 306445861401.178
         },
         {
           "year": 2016,
-          "value": 318627003016.731
+          "value": 318626993116.213
         },
         {
           "year": 2017,
-          "value": 328480736802.76
+          "value": 328480735152.088
         },
         {
           "year": 2018,
-          "value": 346841896587.313
+          "value": 346841891684.293
         },
         {
           "year": 2019,
-          "value": 376823402239.136
+          "value": 376823398924.194
         },
         {
           "year": 2020,
-          "value": 361751145451.597
+          "value": 361751154116.742
         },
         {
           "year": 2021,
-          "value": 394087359848.11
+          "value": 394087349976.95
         },
         {
           "year": 2022,
-          "value": 404353369604.631
+          "value": 404353363405.774
         },
         {
           "year": 2023,
-          "value": 437055627245.138
+          "value": 437055623742.739
         },
         {
           "year": 2024,
-          "value": 461671157904.74
+          "value": 461671157364.146
         },
         {
           "year": 2025,
-          "value": 487086123720.417
+          "value": 487086127339.286
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PHL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -94,53 +94,53 @@
       "series": [
         {
           "year": 2015,
-          "value": 6.34830971672761
+          "value": 6.34830459915466
         },
         {
           "year": 2016,
-          "value": 7.14945675000752
+          "value": 7.14946066972466
         },
         {
           "year": 2017,
-          "value": 6.9309883258402
+          "value": 6.93098709081849
         },
         {
           "year": 2018,
-          "value": 6.34148557153473
+          "value": 6.34148460134266
         },
         {
           "year": 2019,
-          "value": 6.11852566221303
+          "value": 6.11852928986778
         },
         {
           "year": 2020,
-          "value": -9.51829474045297
+          "value": -9.51829799598623
         },
         {
           "year": 2021,
-          "value": 5.71473313185116
+          "value": 5.71473356216042
         },
         {
           "year": 2022,
-          "value": 7.58098212785563
+          "value": 7.58098506997055
         },
         {
           "year": 2023,
-          "value": 5.51894967856043
+          "value": 5.51895016471047
         },
         {
           "year": 2024,
-          "value": 5.71474526128652
+          "value": 5.71474171369888
         },
         {
           "year": 2025,
-          "value": 4.40240158710621
+          "value": 4.40240386819445
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PHL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -194,7 +194,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PHL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "unemployment": {
@@ -248,7 +248,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PHL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     }
   },

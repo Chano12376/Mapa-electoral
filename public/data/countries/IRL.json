@@ -46,53 +46,53 @@
       "series": [
         {
           "year": 2015,
-          "value": 302101388556.271
+          "value": 301926628071.355
         },
         {
           "year": 2016,
-          "value": 305431252708.748
+          "value": 305289948778.072
         },
         {
           "year": 2017,
-          "value": 348355212568.515
+          "value": 348204918655.116
         },
         {
           "year": 2018,
-          "value": 395780319816.603
+          "value": 395549101914.083
         },
         {
           "year": 2019,
-          "value": 407211793800.713
+          "value": 407030876644.658
         },
         {
           "year": 2020,
-          "value": 436009027818.948
+          "value": 434835116350.641
         },
         {
           "year": 2021,
-          "value": 530394123829.763
+          "value": 530422553358.596
         },
         {
           "year": 2022,
-          "value": 548341794599.09
+          "value": 551005754921.891
         },
         {
           "year": 2023,
-          "value": 567372737459.116
+          "value": 563116215380.292
         },
         {
           "year": 2024,
-          "value": 609157459747.205
+          "value": 608233405563.902
         },
         {
           "year": 2025,
-          "value": 721701359046.313
+          "value": 680748080792.328
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IRL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -100,53 +100,53 @@
       "series": [
         {
           "year": 2015,
-          "value": 24.6239856364006
+          "value": 24.6486406924399
         },
         {
           "year": 2016,
-          "value": 1.22271661130947
+          "value": 1.22152233623648
         },
         {
           "year": 2017,
-          "value": 10.1088576065965
+          "value": 10.1065122226217
         },
         {
           "year": 2018,
-          "value": 7.68865937437435
+          "value": 7.684262361126
         },
         {
           "year": 2019,
-          "value": 4.97288003766816
+          "value": 4.97804809711077
         },
         {
           "year": 2020,
-          "value": 7.15369505735335
+          "value": 6.98325378368878
         },
         {
           "year": 2021,
-          "value": 16.2581881158197
+          "value": 16.5564012838781
         },
         {
           "year": 2022,
-          "value": 7.51113888415304
+          "value": 8.15810583602759
         },
         {
           "year": 2023,
-          "value": -2.53637409313261
+          "value": -3.30561952349821
         },
         {
           "year": 2024,
-          "value": 2.59946721553708
+          "value": 3.62209814670527
         },
         {
           "year": 2025,
-          "value": 12.3375990291434
+          "value": 7.97045784062249
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IRL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -200,7 +200,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IRL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "unemployment": {
@@ -254,7 +254,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IRL",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     }
   },

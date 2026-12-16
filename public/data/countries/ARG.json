@@ -78,21 +78,21 @@
         },
         {
           "year": 2023,
-          "value": 649461687959.174
+          "value": 654652873914.221
         },
         {
           "year": 2024,
-          "value": 638365455340.04
+          "value": 638876440535.089
         },
         {
           "year": 2025,
-          "value": 683097891618.597
+          "value": 685206867644.208
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ARG",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "gdpGrowth": {
@@ -132,21 +132,21 @@
         },
         {
           "year": 2023,
-          "value": -1.85578803046339
+          "value": -1.85083248050834
         },
         {
           "year": 2024,
-          "value": -1.34293072157739
+          "value": -1.36775735485594
         },
         {
           "year": 2025,
-          "value": 4.36733330217022
+          "value": 4.48324462754515
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ARG",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "inflation": {
@@ -184,7 +184,7 @@
       "lastYear": 2024,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARG",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     },
     "unemployment": {
@@ -238,7 +238,7 @@
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ARG",
-      "sourceLastUpdated": "2026-11-11",
+      "sourceLastUpdated": "2026-12-16",
       "retrievedAt": "2026-12-16"
     }
   },

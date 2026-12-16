@@ -36,21 +36,21 @@
       },
       {
         "year": 2023,
-        "value": 3056250648138.29
+        "value": 3064127581962.41
       },
       {
         "year": 2024,
-        "value": 3160442622465.08
+        "value": 3177042334047.97
       },
       {
         "year": 2025,
-        "value": 3366315927447.33
+        "value": 3379842729586.78
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FRA",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "gdpGrowth": {
@@ -212,7 +212,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FRA",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   }
 }

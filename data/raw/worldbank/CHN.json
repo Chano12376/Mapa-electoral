@@ -50,7 +50,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CHN",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "gdpGrowth": {
@@ -58,53 +58,53 @@
     "series": [
       {
         "year": 2015,
-        "value": 6.98162255562367
+        "value": 6.98162255571715
       },
       {
         "year": 2016,
-        "value": 6.7736886867727
+        "value": 6.77368868675883
       },
       {
         "year": 2017,
-        "value": 6.89123916636191
+        "value": 6.89123916631016
       },
       {
         "year": 2018,
-        "value": 6.757806142324
+        "value": 6.75780614239527
       },
       {
         "year": 2019,
-        "value": 6.06737806333672
+        "value": 6.06737806330284
       },
       {
         "year": 2020,
-        "value": 2.33950385203023
+        "value": 2.33950385202921
       },
       {
         "year": 2021,
-        "value": 8.57038414981781
+        "value": 8.57038414986226
       },
       {
         "year": 2022,
-        "value": 3.13385438394069
+        "value": 3.13385438389491
       },
       {
         "year": 2023,
-        "value": 5.41600334492955
+        "value": 5.41600334493752
       },
       {
         "year": 2024,
-        "value": 4.95830378788091
+        "value": 4.95830378787745
       },
       {
         "year": 2025,
-        "value": 4.95994886240992
+        "value": 4.95994886238805
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CHN",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "inflation": {
@@ -158,7 +158,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CHN",
-    "sourceLastUpdated": "2026-11-11",
+    "sourceLastUpdated": "2026-12-16",
     "retrievedAt": "2026-12-16"
   },
   "unemployment": {
