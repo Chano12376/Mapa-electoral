@@ -51,61 +51,61 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=RUS",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-16"
+    "retrievedAt": "2026-12-17"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
       {
         "year": 2015,
-        "value": -1.9727192264298
+        "value": -1.97271922637542
       },
       {
         "year": 2016,
-        "value": 0.193671130698817
+        "value": 0.19367113060828
       },
       {
         "year": 2017,
-        "value": 1.82670527549192
+        "value": 1.82670527559388
       },
       {
         "year": 2018,
-        "value": 2.80634082046656
+        "value": 2.80634082044813
       },
       {
         "year": 2019,
-        "value": 2.19807571381982
+        "value": 2.19807571380863
       },
       {
         "year": 2020,
-        "value": -2.65365449695453
+        "value": -2.65365449699118
       },
       {
         "year": 2021,
-        "value": 5.866491772979
+        "value": 5.86649177302554
       },
       {
         "year": 2022,
-        "value": -1.43537063467896
+        "value": -1.43537063469195
       },
       {
         "year": 2023,
-        "value": 4.06661395813023
+        "value": 4.06661395806249
       },
       {
         "year": 2024,
-        "value": 4.92167966203073
+        "value": 4.92167966206942
       },
       {
         "year": 2025,
-        "value": 1.00117656925738
+        "value": 1.00117656925254
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RUS",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -158,8 +158,8 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RUS",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -213,6 +213,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RUS",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-16"
+    "retrievedAt": "2026-12-17"
   }
 }

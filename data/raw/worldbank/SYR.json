@@ -4,23 +4,23 @@
     "series": [
       {
         "year": 2015,
-        "value": 16466861435.0236
+        "value": 16291287892.6523
       },
       {
         "year": 2016,
-        "value": 12597854088.3602
+        "value": 12575218783.4197
       },
       {
         "year": 2017,
-        "value": 16369842725.4718
+        "value": 16309124166.979
       },
       {
         "year": 2018,
-        "value": 21497779247.9835
+        "value": 21514472673.7074
       },
       {
         "year": 2019,
-        "value": 22583046644.6891
+        "value": 23133888576.3945
       },
       {
         "year": 2020,
@@ -38,50 +38,50 @@
     "lastYear": 2022,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SYR",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
       {
         "year": 2015,
-        "value": -4.17969204561759
+        "value": -4.17978525299547
       },
       {
         "year": 2016,
-        "value": -6.40568496867387
+        "value": -6.40572136058698
       },
       {
         "year": 2017,
-        "value": -0.723346297115341
+        "value": -0.723281246696899
       },
       {
         "year": 2018,
-        "value": 1.39323324059961
+        "value": 1.39317641744148
       },
       {
         "year": 2019,
-        "value": 1.22072818348491
+        "value": 1.22072754866988
       },
       {
         "year": 2020,
-        "value": 0.954914586675713
+        "value": 0.954915562404949
       },
       {
         "year": 2021,
-        "value": 1.7896919997567
+        "value": 1.78969135819544
       },
       {
         "year": 2022,
-        "value": -0.20247264200475
+        "value": -0.202472898404949
       }
     ],
     "lastYear": 2022,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SYR",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -110,8 +110,8 @@
     "lastYear": 2019,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SYR",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -164,7 +164,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SYR",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   }
 }

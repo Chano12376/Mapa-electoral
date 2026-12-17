@@ -70,11 +70,11 @@
         },
         {
           "year": 2021,
-          "value": 59067289573.5102
+          "value": 59091295716.7292
         },
         {
           "year": 2022,
-          "value": 70422346142.2023
+          "value": 70432585748.7306
         },
         {
           "year": 2023,
@@ -82,18 +82,18 @@
         },
         {
           "year": 2024,
-          "value": 75716176105.0704
+          "value": 76724026273.9919
         },
         {
           "year": 2025,
-          "value": 91030531316.9936
+          "value": 92833570213.0598
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=COD",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-16"
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-17"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -140,14 +140,14 @@
         },
         {
           "year": 2025,
-          "value": 5.75924471639999
+          "value": 5.71071892829933
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=COD",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-16"
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-17"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -165,7 +165,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=COD",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-16"
+      "retrievedAt": "2026-12-17"
     },
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
@@ -219,8 +219,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=COD",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-16"
+      "retrievedAt": "2026-12-17"
     }
   },
-  "builtAt": "2026-12-16"
+  "builtAt": "2026-12-17"
 }

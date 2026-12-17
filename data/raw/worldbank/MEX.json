@@ -51,61 +51,61 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=MEX",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-16"
+    "retrievedAt": "2026-12-17"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
       {
         "year": 2015,
-        "value": 2.70232343024026
+        "value": 2.70232341652434
       },
       {
         "year": 2016,
-        "value": 1.7724932254128
+        "value": 1.77249323423609
       },
       {
         "year": 2017,
-        "value": 1.87172854648381
+        "value": 1.87172854210667
       },
       {
         "year": 2018,
-        "value": 1.97208211101069
+        "value": 1.97208210257511
       },
       {
         "year": 2019,
-        "value": -0.392690513290532
+        "value": -0.392690513323018
       },
       {
         "year": 2020,
-        "value": -8.35403459379062
+        "value": -8.35403456956927
       },
       {
         "year": 2021,
-        "value": 6.04848347173572
+        "value": 6.04848345704632
       },
       {
         "year": 2022,
-        "value": 3.70975708309098
+        "value": 3.70975708293248
       },
       {
         "year": 2023,
-        "value": 3.1067964131456
+        "value": 3.12254447578901
       },
       {
         "year": 2024,
-        "value": 1.35057631384696
+        "value": 1.45993529688812
       },
       {
         "year": 2025,
-        "value": 0.561683456144578
+        "value": 0.49702770288711
       }
     ],
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=MEX",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -158,8 +158,8 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MEX",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -212,7 +212,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MEX",
-    "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-16"
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-17"
   }
 }
