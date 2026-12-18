@@ -33,7 +33,7 @@
       "scale": "0 izquierda – 10 derecha",
       "source": "ParlGov (Döring, Huber y Manow)",
       "sourceUrl": "https://www.parlgov.org/",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     }
   },
   "nextElection": {
@@ -47,60 +47,7 @@
     "checkedAt": "2026-11-22"
   },
   "indicators": {
-    "gdpUsd": {
-      "indicator": "NY.GDP.MKTP.CD",
-      "series": [
-        {
-          "year": 2015,
-          "value": 501602351911.6
-        },
-        {
-          "year": 2016,
-          "value": 513058312950.939
-        },
-        {
-          "year": 2017,
-          "value": 535172356784.769
-        },
-        {
-          "year": 2018,
-          "value": 549649344043.182
-        },
-        {
-          "year": 2019,
-          "value": 530894124494.418
-        },
-        {
-          "year": 2020,
-          "value": 544265668451.678
-        },
-        {
-          "year": 2021,
-          "value": 631693331300.776
-        },
-        {
-          "year": 2022,
-          "value": 575071237640.921
-        },
-        {
-          "year": 2023,
-          "value": 578990915246.07
-        },
-        {
-          "year": 2024,
-          "value": 609695369437.505
-        },
-        {
-          "year": 2025,
-          "value": 676540484618.291
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SWE",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
-    },
+    "gdpUsd": null,
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
       "series": [
@@ -153,7 +100,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SWE",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -207,62 +154,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SWE",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     },
-    "unemployment": {
-      "indicator": "SL.UEM.TOTL.ZS",
-      "series": [
-        {
-          "year": 2015,
-          "value": 7.432
-        },
-        {
-          "year": 2016,
-          "value": 6.99
-        },
-        {
-          "year": 2017,
-          "value": 6.718
-        },
-        {
-          "year": 2018,
-          "value": 6.365
-        },
-        {
-          "year": 2019,
-          "value": 6.833
-        },
-        {
-          "year": 2020,
-          "value": 8.291
-        },
-        {
-          "year": 2021,
-          "value": 8.803
-        },
-        {
-          "year": 2022,
-          "value": 7.417
-        },
-        {
-          "year": 2023,
-          "value": 7.611
-        },
-        {
-          "year": 2024,
-          "value": 8.4
-        },
-        {
-          "year": 2025,
-          "value": 8.694
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SWE",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
-    }
+    "unemployment": null
   },
-  "builtAt": "2026-12-17"
+  "builtAt": "2026-12-18"
 }

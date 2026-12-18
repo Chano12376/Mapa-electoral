@@ -41,60 +41,7 @@
     "checkedAt": "2026-11-23"
   },
   "indicators": {
-    "gdpUsd": {
-      "indicator": "NY.GDP.MKTP.CD",
-      "series": [
-        {
-          "year": 2015,
-          "value": 299963590534.773
-        },
-        {
-          "year": 2016,
-          "value": 313630000130.435
-        },
-        {
-          "year": 2017,
-          "value": 339205534861.1
-        },
-        {
-          "year": 2018,
-          "value": 356128166704.921
-        },
-        {
-          "year": 2019,
-          "value": 320909472770.669
-        },
-        {
-          "year": 2020,
-          "value": 300425609817.981
-        },
-        {
-          "year": 2021,
-          "value": 348854888741.458
-        },
-        {
-          "year": 2022,
-          "value": 375516083282.771
-        },
-        {
-          "year": 2023,
-          "value": 336986115220.927
-        },
-        {
-          "year": 2024,
-          "value": 372725338569.397
-        },
-        {
-          "year": 2025,
-          "value": 408629049469.252
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PAK",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
-    },
+    "gdpUsd": null,
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
       "series": [
@@ -147,7 +94,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PAK",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -201,7 +148,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PAK",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     },
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
@@ -255,8 +202,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PAK",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     }
   },
-  "builtAt": "2026-12-17"
+  "builtAt": "2026-12-18"
 }

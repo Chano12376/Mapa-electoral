@@ -1,58 +1,4 @@
 {
-  "gdpUsd": {
-    "indicator": "NY.GDP.MKTP.CD",
-    "series": [
-      {
-        "year": 2015,
-        "value": 55767806100
-      },
-      {
-        "year": 2016,
-        "value": 59760858700
-      },
-      {
-        "year": 2017,
-        "value": 64327688800
-      },
-      {
-        "year": 2018,
-        "value": 67316471181.2488
-      },
-      {
-        "year": 2019,
-        "value": 69778991192.557
-      },
-      {
-        "year": 2020,
-        "value": 57059846521.5326
-      },
-      {
-        "year": 2021,
-        "value": 67396392506.2378
-      },
-      {
-        "year": 2022,
-        "value": 76479304470.9375
-      },
-      {
-        "year": 2023,
-        "value": 83816632314.5555
-      },
-      {
-        "year": 2024,
-        "value": 86557556088.0395
-      },
-      {
-        "year": 2025,
-        "value": 90698788152.6334
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PAN",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
-  },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
@@ -105,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PAN",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -159,7 +105,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PAN",
     "sourceLastUpdated": "2026-11-11",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -213,6 +159,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PAN",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   }
 }

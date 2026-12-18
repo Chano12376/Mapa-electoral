@@ -51,61 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GRD",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
-  },
-  "gdpGrowth": {
-    "indicator": "NY.GDP.MKTP.KD.ZG",
-    "series": [
-      {
-        "year": 2015,
-        "value": 6.44522314693144
-      },
-      {
-        "year": 2016,
-        "value": 3.7396039558691
-      },
-      {
-        "year": 2017,
-        "value": 4.43867566948151
-      },
-      {
-        "year": 2018,
-        "value": 4.36144039364797
-      },
-      {
-        "year": 2019,
-        "value": 0.676511738873756
-      },
-      {
-        "year": 2020,
-        "value": -13.7566222572107
-      },
-      {
-        "year": 2021,
-        "value": 4.6977240232674
-      },
-      {
-        "year": 2022,
-        "value": 7.3
-      },
-      {
-        "year": 2023,
-        "value": 4.50000000000001
-      },
-      {
-        "year": 2024,
-        "value": 3.19999999999997
-      },
-      {
-        "year": 2025,
-        "value": 5.80000000000014
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GRD",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -159,7 +105,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GRD",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -168,6 +114,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GRD",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   }
 }

@@ -33,7 +33,7 @@
       "scale": "0 izquierda – 10 derecha",
       "source": "ParlGov (Döring, Huber y Manow)",
       "sourceUrl": "https://www.parlgov.org/",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     }
   },
   "nextElection": {
@@ -99,61 +99,61 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GBR",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
       "series": [
         {
           "year": 2015,
-          "value": 2.14040559501902
+          "value": 2.14040560033371
         },
         {
           "year": 2016,
-          "value": 2.20652020841858
+          "value": 2.20652020635357
         },
         {
           "year": 2017,
-          "value": 3.02322220518028
+          "value": 3.02322219840339
         },
         {
           "year": 2018,
-          "value": 1.5513309459118
+          "value": 1.55133095078786
         },
         {
           "year": 2019,
-          "value": 1.25629902597674
+          "value": 1.25629899760824
         },
         {
           "year": 2020,
-          "value": -10.047896655504
+          "value": -10.047896637362
         },
         {
           "year": 2021,
-          "value": 8.54311185896519
+          "value": 8.5431118453255
         },
         {
           "year": 2022,
-          "value": 5.14970390672147
+          "value": 5.14970388522993
         },
         {
           "year": 2023,
-          "value": 0.27165001445033
+          "value": 0.271650048355255
         },
         {
           "year": 2024,
-          "value": 1.04241607295292
+          "value": 1.08027716858781
         },
         {
           "year": 2025,
-          "value": 1.31474048837619
+          "value": 1.38844207858726
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GBR",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "sourceLastUpdated": "2026-11-11",
+      "retrievedAt": "2026-12-18"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -207,62 +207,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GBR",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
+      "retrievedAt": "2026-12-18"
     },
-    "unemployment": {
-      "indicator": "SL.UEM.TOTL.ZS",
-      "series": [
-        {
-          "year": 2015,
-          "value": 5.552
-        },
-        {
-          "year": 2016,
-          "value": 4.909
-        },
-        {
-          "year": 2017,
-          "value": 4.501
-        },
-        {
-          "year": 2018,
-          "value": 4.145
-        },
-        {
-          "year": 2019,
-          "value": 3.657
-        },
-        {
-          "year": 2020,
-          "value": 4.472
-        },
-        {
-          "year": 2021,
-          "value": 4.864
-        },
-        {
-          "year": 2022,
-          "value": 3.768
-        },
-        {
-          "year": 2023,
-          "value": 4.025
-        },
-        {
-          "year": 2024,
-          "value": 4.361
-        },
-        {
-          "year": 2025,
-          "value": 4.746
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GBR",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-17"
-    }
+    "unemployment": null
   },
-  "builtAt": "2026-12-17"
+  "builtAt": "2026-12-18"
 }

@@ -51,61 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=UGA",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
-  },
-  "gdpGrowth": {
-    "indicator": "NY.GDP.MKTP.KD.ZG",
-    "series": [
-      {
-        "year": 2015,
-        "value": 5.18785986002466
-      },
-      {
-        "year": 2016,
-        "value": 4.78100029254482
-      },
-      {
-        "year": 2017,
-        "value": 3.13140551723596
-      },
-      {
-        "year": 2018,
-        "value": 6.30392378262997
-      },
-      {
-        "year": 2019,
-        "value": 6.43874503276439
-      },
-      {
-        "year": 2020,
-        "value": 2.95130642218098
-      },
-      {
-        "year": 2021,
-        "value": 3.53658034070898
-      },
-      {
-        "year": 2022,
-        "value": 4.58802192181773
-      },
-      {
-        "year": 2023,
-        "value": 5.33697295511469
-      },
-      {
-        "year": 2024,
-        "value": 6.05558075875589
-      },
-      {
-        "year": 2025,
-        "value": 6.33181157677313
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UGA",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -159,60 +105,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UGA",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
-  },
-  "unemployment": {
-    "indicator": "SL.UEM.TOTL.ZS",
-    "series": [
-      {
-        "year": 2015,
-        "value": 2.681
-      },
-      {
-        "year": 2016,
-        "value": 3.002
-      },
-      {
-        "year": 2017,
-        "value": 3.428
-      },
-      {
-        "year": 2018,
-        "value": 3.249
-      },
-      {
-        "year": 2019,
-        "value": 3.057
-      },
-      {
-        "year": 2020,
-        "value": 3.819
-      },
-      {
-        "year": 2021,
-        "value": 3.416
-      },
-      {
-        "year": 2022,
-        "value": 2.885
-      },
-      {
-        "year": 2023,
-        "value": 2.754
-      },
-      {
-        "year": 2024,
-        "value": 2.74
-      },
-      {
-        "year": 2025,
-        "value": 2.746
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=UGA",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   }
 }

@@ -51,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=EGY",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -105,7 +105,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=EGY",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "retrievedAt": "2026-12-18"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -158,61 +158,7 @@
     "lastYear": 2025,
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EGY",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
-  },
-  "unemployment": {
-    "indicator": "SL.UEM.TOTL.ZS",
-    "series": [
-      {
-        "year": 2015,
-        "value": 13.052
-      },
-      {
-        "year": 2016,
-        "value": 12.45
-      },
-      {
-        "year": 2017,
-        "value": 11.767
-      },
-      {
-        "year": 2018,
-        "value": 9.855
-      },
-      {
-        "year": 2019,
-        "value": 7.851
-      },
-      {
-        "year": 2020,
-        "value": 7.974
-      },
-      {
-        "year": 2021,
-        "value": 7.441
-      },
-      {
-        "year": 2022,
-        "value": 6.546
-      },
-      {
-        "year": 2023,
-        "value": 6.753
-      },
-      {
-        "year": 2024,
-        "value": 6.817
-      },
-      {
-        "year": 2025,
-        "value": 6.781
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=EGY",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-17"
+    "sourceLastUpdated": "2026-11-11",
+    "retrievedAt": "2026-12-18"
   }
 }
