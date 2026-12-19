@@ -93,11 +93,11 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IND",
       "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "gdpGrowth": null,
     "inflation": null,
     "unemployment": null
   },
-  "builtAt": "2026-12-18"
+  "builtAt": "2026-12-19"
 }

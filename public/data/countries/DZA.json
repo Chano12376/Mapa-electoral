@@ -87,7 +87,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DZA",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "gdpGrowth": null,
     "inflation": {
@@ -142,9 +142,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=DZA",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "unemployment": null
   },
-  "builtAt": "2026-12-18"
+  "builtAt": "2026-12-19"
 }

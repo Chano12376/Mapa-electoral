@@ -51,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=SUR",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-18"
+    "retrievedAt": "2026-12-19"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -97,6 +97,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SUR",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-18"
+    "retrievedAt": "2026-12-19"
   }
 }

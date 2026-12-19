@@ -33,7 +33,7 @@
       "scale": "0 izquierda – 10 derecha",
       "source": "ParlGov (Döring, Huber y Manow)",
       "sourceUrl": "https://www.parlgov.org/",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     }
   },
   "nextElection": {
@@ -100,7 +100,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=SWE",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -154,9 +154,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SWE",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "unemployment": null
   },
-  "builtAt": "2026-12-18"
+  "builtAt": "2026-12-19"
 }

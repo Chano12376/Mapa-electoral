@@ -93,7 +93,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CRI",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -147,7 +147,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CRI",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-18"
+      "retrievedAt": "2026-12-19"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -166,11 +166,11 @@
         },
         {
           "year": 2018,
-          "value": 2.2211146152658
+          "value": 2.22111461526588
         },
         {
           "year": 2019,
-          "value": 2.09604635327807
+          "value": 2.09604635327798
         },
         {
           "year": 2020,
@@ -178,11 +178,11 @@
         },
         {
           "year": 2021,
-          "value": 1.72647755109241
+          "value": 1.72647755109233
         },
         {
           "year": 2022,
-          "value": 8.27477490232654
+          "value": 8.27477490232669
         },
         {
           "year": 2023,
@@ -190,20 +190,20 @@
         },
         {
           "year": 2024,
-          "value": -0.412853001047069
+          "value": -0.412853001047068
         },
         {
           "year": 2025,
-          "value": -0.073671440596217
+          "value": -0.0736714405962868
         }
       ],
       "lastYear": 2025,
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CRI",
-      "sourceLastUpdated": "2026-11-11",
-      "retrievedAt": "2026-12-18"
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-19"
     },
     "unemployment": null
   },
-  "builtAt": "2026-12-18"
+  "builtAt": "2026-12-19"
 }

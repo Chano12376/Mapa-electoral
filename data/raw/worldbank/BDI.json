@@ -51,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BDI",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-18"
+    "retrievedAt": "2026-12-19"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -105,6 +105,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BDI",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-18"
+    "retrievedAt": "2026-12-19"
   }
 }
