@@ -87,7 +87,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=JOR",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-22"
+      "retrievedAt": "2026-12-23"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -141,62 +141,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=JOR",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-22"
+      "retrievedAt": "2026-12-23"
     },
-    "inflation": {
-      "indicator": "FP.CPI.TOTL.ZG",
-      "series": [
-        {
-          "year": 2015,
-          "value": -0.876851359704049
-        },
-        {
-          "year": 2016,
-          "value": -0.778430463054141
-        },
-        {
-          "year": 2017,
-          "value": 3.32389447576097
-        },
-        {
-          "year": 2018,
-          "value": 4.46231108475481
-        },
-        {
-          "year": 2019,
-          "value": 0.7615140472656
-        },
-        {
-          "year": 2020,
-          "value": 0.333294350628378
-        },
-        {
-          "year": 2021,
-          "value": 1.34609377243117
-        },
-        {
-          "year": 2022,
-          "value": 4.22915568897117
-        },
-        {
-          "year": 2023,
-          "value": 2.08486986327133
-        },
-        {
-          "year": 2024,
-          "value": 1.55659611283952
-        },
-        {
-          "year": 2025,
-          "value": 1.76646490894205
-        }
-      ],
-      "lastYear": 2025,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JOR",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-22"
-    },
+    "inflation": null,
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
       "series": [
@@ -249,8 +196,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=JOR",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-22"
+      "retrievedAt": "2026-12-23"
     }
   },
-  "builtAt": "2026-12-22"
+  "builtAt": "2026-12-23"
 }

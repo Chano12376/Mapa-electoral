@@ -1,58 +1,4 @@
 {
-  "gdpUsd": {
-    "indicator": "NY.GDP.MKTP.CD",
-    "series": [
-      {
-        "year": 2015,
-        "value": 2946961001318.11
-      },
-      {
-        "year": 2016,
-        "value": 2707858057251.1
-      },
-      {
-        "year": 2017,
-        "value": 2705795328223.85
-      },
-      {
-        "year": 2018,
-        "value": 2905760881255.45
-      },
-      {
-        "year": 2019,
-        "value": 2889076683324.42
-      },
-      {
-        "year": 2020,
-        "value": 2732987380617.1
-      },
-      {
-        "year": 2021,
-        "value": 3208581320063.57
-      },
-      {
-        "year": 2022,
-        "value": 3193333564389.97
-      },
-      {
-        "year": 2023,
-        "value": 3438548436680.44
-      },
-      {
-        "year": 2024,
-        "value": 3712801461775.17
-      },
-      {
-        "year": 2025,
-        "value": 4008819486936.78
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GBR",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-22"
-  },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
@@ -105,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=GBR",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-22"
+    "retrievedAt": "2026-12-23"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -159,60 +105,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GBR",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-22"
-  },
-  "unemployment": {
-    "indicator": "SL.UEM.TOTL.ZS",
-    "series": [
-      {
-        "year": 2015,
-        "value": 5.552
-      },
-      {
-        "year": 2016,
-        "value": 4.909
-      },
-      {
-        "year": 2017,
-        "value": 4.501
-      },
-      {
-        "year": 2018,
-        "value": 4.145
-      },
-      {
-        "year": 2019,
-        "value": 3.657
-      },
-      {
-        "year": 2020,
-        "value": 4.472
-      },
-      {
-        "year": 2021,
-        "value": 4.864
-      },
-      {
-        "year": 2022,
-        "value": 3.768
-      },
-      {
-        "year": 2023,
-        "value": 4.025
-      },
-      {
-        "year": 2024,
-        "value": 4.361
-      },
-      {
-        "year": 2025,
-        "value": 4.746
-      }
-    ],
-    "lastYear": 2025,
-    "source": "Banco Mundial (World Development Indicators)",
-    "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GBR",
-    "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-22"
+    "retrievedAt": "2026-12-23"
   }
 }
