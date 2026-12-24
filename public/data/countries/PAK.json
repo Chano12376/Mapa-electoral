@@ -93,7 +93,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=PAK",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -147,10 +147,116 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=PAK",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     },
-    "inflation": null,
-    "unemployment": null
+    "inflation": {
+      "indicator": "FP.CPI.TOTL.ZG",
+      "series": [
+        {
+          "year": 2015,
+          "value": 2.52932817254228
+        },
+        {
+          "year": 2016,
+          "value": 3.7651191635658
+        },
+        {
+          "year": 2017,
+          "value": 4.08537368032608
+        },
+        {
+          "year": 2018,
+          "value": 5.07805725868916
+        },
+        {
+          "year": 2019,
+          "value": 10.5780305672024
+        },
+        {
+          "year": 2020,
+          "value": 9.74011619320125
+        },
+        {
+          "year": 2021,
+          "value": 9.49641577285205
+        },
+        {
+          "year": 2022,
+          "value": 19.8738599646655
+        },
+        {
+          "year": 2023,
+          "value": 30.7681280657005
+        },
+        {
+          "year": 2024,
+          "value": 12.6325318530451
+        },
+        {
+          "year": 2025,
+          "value": 3.54555214890892
+        }
+      ],
+      "lastYear": 2025,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=PAK",
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-24"
+    },
+    "unemployment": {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "series": [
+        {
+          "year": 2015,
+          "value": 3.566
+        },
+        {
+          "year": 2016,
+          "value": 2.285
+        },
+        {
+          "year": 2017,
+          "value": 3.204
+        },
+        {
+          "year": 2018,
+          "value": 4.083
+        },
+        {
+          "year": 2019,
+          "value": 4.83
+        },
+        {
+          "year": 2020,
+          "value": 5.994
+        },
+        {
+          "year": 2021,
+          "value": 6.338
+        },
+        {
+          "year": 2022,
+          "value": 5.291
+        },
+        {
+          "year": 2023,
+          "value": 5.237
+        },
+        {
+          "year": 2024,
+          "value": 5.492
+        },
+        {
+          "year": 2025,
+          "value": 5.42
+        }
+      ],
+      "lastYear": 2025,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PAK",
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-24"
+    }
   },
-  "builtAt": "2026-12-23"
+  "builtAt": "2026-12-24"
 }

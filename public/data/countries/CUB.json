@@ -41,7 +41,40 @@
     "checkedAt": "2026-11-23"
   },
   "indicators": {
-    "gdpUsd": null,
+    "gdpUsd": {
+      "indicator": "NY.GDP.MKTP.CD",
+      "series": [
+        {
+          "year": 2015,
+          "value": 87132800000
+        },
+        {
+          "year": 2016,
+          "value": 91370407900
+        },
+        {
+          "year": 2017,
+          "value": 96850649700
+        },
+        {
+          "year": 2018,
+          "value": 100050036100
+        },
+        {
+          "year": 2019,
+          "value": 103427600000
+        },
+        {
+          "year": 2020,
+          "value": 107352000000
+        }
+      ],
+      "lastYear": 2020,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CUB",
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-24"
+    },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
       "series": [
@@ -90,9 +123,17 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CUB",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     },
-    "inflation": null,
+    "inflation": {
+      "indicator": "FP.CPI.TOTL.ZG",
+      "series": [],
+      "lastYear": null,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CUB",
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-24"
+    },
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
       "series": [
@@ -145,8 +186,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CUB",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     }
   },
-  "builtAt": "2026-12-23"
+  "builtAt": "2026-12-24"
 }

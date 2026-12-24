@@ -87,7 +87,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HRV",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -141,9 +141,62 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=HRV",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     },
-    "inflation": null,
+    "inflation": {
+      "indicator": "FP.CPI.TOTL.ZG",
+      "series": [
+        {
+          "year": 2015,
+          "value": -0.464499004645002
+        },
+        {
+          "year": 2016,
+          "value": -1.12500000000002
+        },
+        {
+          "year": 2017,
+          "value": 1.12937210282346
+        },
+        {
+          "year": 2018,
+          "value": 1.50012501041747
+        },
+        {
+          "year": 2019,
+          "value": 0.771820346498111
+        },
+        {
+          "year": 2020,
+          "value": 0.154811374562106
+        },
+        {
+          "year": 2021,
+          "value": 2.5545069964204
+        },
+        {
+          "year": 2022,
+          "value": 10.7805806758686
+        },
+        {
+          "year": 2023,
+          "value": 7.94128177586822
+        },
+        {
+          "year": 2024,
+          "value": 2.97200477643625
+        },
+        {
+          "year": 2025,
+          "value": 3.69153459605728
+        }
+      ],
+      "lastYear": 2025,
+      "source": "Banco Mundial (World Development Indicators)",
+      "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HRV",
+      "sourceLastUpdated": "2026-12-16",
+      "retrievedAt": "2026-12-24"
+    },
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
       "series": [
@@ -196,8 +249,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=HRV",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-23"
+      "retrievedAt": "2026-12-24"
     }
   },
-  "builtAt": "2026-12-23"
+  "builtAt": "2026-12-24"
 }

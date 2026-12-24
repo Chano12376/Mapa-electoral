@@ -1,4 +1,58 @@
 {
+  "gdpUsd": {
+    "indicator": "NY.GDP.MKTP.CD",
+    "series": [
+      {
+        "year": 2015,
+        "value": 14849629308.6025
+      },
+      {
+        "year": 2016,
+        "value": 14069277526.2278
+      },
+      {
+        "year": 2017,
+        "value": 15093357161.1498
+      },
+      {
+        "year": 2018,
+        "value": 16403864617.8458
+      },
+      {
+        "year": 2019,
+        "value": 15016090929.5125
+      },
+      {
+        "year": 2020,
+        "value": 14508222518.3018
+      },
+      {
+        "year": 2021,
+        "value": 20754978152.2134
+      },
+      {
+        "year": 2022,
+        "value": 20113007125.93
+      },
+      {
+        "year": 2023,
+        "value": 19572288894.1581
+      },
+      {
+        "year": 2024,
+        "value": 24255657481.2502
+      },
+      {
+        "year": 2025,
+        "value": 32077278491.0407
+      }
+    ],
+    "lastYear": 2025,
+    "source": "Banco Mundial (World Development Indicators)",
+    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HTI",
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-24"
+  },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
@@ -51,7 +105,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=HTI",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -105,7 +159,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HTI",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -159,6 +213,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=HTI",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   }
 }

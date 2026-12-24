@@ -51,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BRB",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -105,6 +105,102 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=BRB",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
+  },
+  "inflation": {
+    "indicator": "FP.CPI.TOTL.ZG",
+    "series": [
+      {
+        "year": 2015,
+        "value": -1.11278992510958
+      },
+      {
+        "year": 2016,
+        "value": 1.28192813061895
+      },
+      {
+        "year": 2017,
+        "value": 4.66018463955995
+      },
+      {
+        "year": 2018,
+        "value": 3.1060057242059
+      },
+      {
+        "year": 2019,
+        "value": 1.67662473276987
+      },
+      {
+        "year": 2023,
+        "value": 3.18718905472631
+      },
+      {
+        "year": 2024,
+        "value": 1.44643664306159
+      },
+      {
+        "year": 2025,
+        "value": 0.846576563196289
+      }
+    ],
+    "lastYear": 2025,
+    "source": "Banco Mundial (World Development Indicators)",
+    "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BRB",
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-24"
+  },
+  "unemployment": {
+    "indicator": "SL.UEM.TOTL.ZS",
+    "series": [
+      {
+        "year": 2015,
+        "value": 9.803
+      },
+      {
+        "year": 2016,
+        "value": 8.247
+      },
+      {
+        "year": 2017,
+        "value": 8.62
+      },
+      {
+        "year": 2018,
+        "value": 8.321
+      },
+      {
+        "year": 2019,
+        "value": 8.41
+      },
+      {
+        "year": 2020,
+        "value": 10.586
+      },
+      {
+        "year": 2021,
+        "value": 11.015
+      },
+      {
+        "year": 2022,
+        "value": 7.261
+      },
+      {
+        "year": 2023,
+        "value": 6.54
+      },
+      {
+        "year": 2024,
+        "value": 6.448
+      },
+      {
+        "year": 2025,
+        "value": 6.524
+      }
+    ],
+    "lastYear": 2025,
+    "source": "Banco Mundial (World Development Indicators)",
+    "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BRB",
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-24"
   }
 }

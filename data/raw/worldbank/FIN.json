@@ -51,7 +51,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FIN",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -105,7 +105,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FIN",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -159,6 +159,60 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=FIN",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
+  },
+  "unemployment": {
+    "indicator": "SL.UEM.TOTL.ZS",
+    "series": [
+      {
+        "year": 2015,
+        "value": 9.376
+      },
+      {
+        "year": 2016,
+        "value": 8.818
+      },
+      {
+        "year": 2017,
+        "value": 8.64
+      },
+      {
+        "year": 2018,
+        "value": 7.361
+      },
+      {
+        "year": 2019,
+        "value": 6.695
+      },
+      {
+        "year": 2020,
+        "value": 7.759
+      },
+      {
+        "year": 2021,
+        "value": 7.617
+      },
+      {
+        "year": 2022,
+        "value": 6.719
+      },
+      {
+        "year": 2023,
+        "value": 7.149
+      },
+      {
+        "year": 2024,
+        "value": 8.4
+      },
+      {
+        "year": 2025,
+        "value": 9.461
+      }
+    ],
+    "lastYear": 2025,
+    "source": "Banco Mundial (World Development Indicators)",
+    "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FIN",
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-24"
   }
 }

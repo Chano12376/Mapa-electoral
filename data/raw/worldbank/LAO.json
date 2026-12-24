@@ -1,4 +1,58 @@
 {
+  "gdpUsd": {
+    "indicator": "NY.GDP.MKTP.CD",
+    "series": [
+      {
+        "year": 2015,
+        "value": 14426380125.6488
+      },
+      {
+        "year": 2016,
+        "value": 15912501722.6143
+      },
+      {
+        "year": 2017,
+        "value": 17071155481.4994
+      },
+      {
+        "year": 2018,
+        "value": 18141641089.7963
+      },
+      {
+        "year": 2019,
+        "value": 18740561512.5555
+      },
+      {
+        "year": 2020,
+        "value": 18981805250.2424
+      },
+      {
+        "year": 2021,
+        "value": 18827148530.9347
+      },
+      {
+        "year": 2022,
+        "value": 15468785203.7532
+      },
+      {
+        "year": 2023,
+        "value": 15843155731.2552
+      },
+      {
+        "year": 2024,
+        "value": 16502933121.3379
+      },
+      {
+        "year": 2025,
+        "value": 18302970218.2848
+      }
+    ],
+    "lastYear": 2025,
+    "source": "Banco Mundial (World Development Indicators)",
+    "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=LAO",
+    "sourceLastUpdated": "2026-12-16",
+    "retrievedAt": "2026-12-24"
+  },
   "gdpGrowth": {
     "indicator": "NY.GDP.MKTP.KD.ZG",
     "series": [
@@ -51,7 +105,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=LAO",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "inflation": {
     "indicator": "FP.CPI.TOTL.ZG",
@@ -105,7 +159,7 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=LAO",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   },
   "unemployment": {
     "indicator": "SL.UEM.TOTL.ZS",
@@ -159,6 +213,6 @@
     "source": "Banco Mundial (World Development Indicators)",
     "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=LAO",
     "sourceLastUpdated": "2026-12-16",
-    "retrievedAt": "2026-12-23"
+    "retrievedAt": "2026-12-24"
   }
 }
