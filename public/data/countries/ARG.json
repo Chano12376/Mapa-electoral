@@ -93,7 +93,7 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ARG",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-30"
+      "retrievedAt": "2026-12-31"
     },
     "gdpGrowth": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -147,46 +147,9 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ARG",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-30"
+      "retrievedAt": "2026-12-31"
     },
-    "inflation": {
-      "indicator": "FP.CPI.TOTL.ZG",
-      "series": [
-        {
-          "year": 2018,
-          "value": 34.2772237131003
-        },
-        {
-          "year": 2019,
-          "value": 53.5483043492339
-        },
-        {
-          "year": 2020,
-          "value": 42.0150947376509
-        },
-        {
-          "year": 2021,
-          "value": 48.4093786255199
-        },
-        {
-          "year": 2022,
-          "value": 72.430757531824
-        },
-        {
-          "year": 2023,
-          "value": 133.488935594175
-        },
-        {
-          "year": 2024,
-          "value": 219.883929014578
-        }
-      ],
-      "lastYear": 2024,
-      "source": "Banco Mundial (World Development Indicators)",
-      "sourceUrl": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARG",
-      "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-30"
-    },
+    "inflation": null,
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
       "series": [
@@ -239,8 +202,8 @@
       "source": "Banco Mundial (World Development Indicators)",
       "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ARG",
       "sourceLastUpdated": "2026-12-16",
-      "retrievedAt": "2026-12-30"
+      "retrievedAt": "2026-12-31"
     }
   },
-  "builtAt": "2026-12-30"
+  "builtAt": "2026-12-31"
 }
