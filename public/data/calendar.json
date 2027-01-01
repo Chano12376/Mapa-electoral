@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-31",
+  "builtAt": "2027-01-01",
   "elections": [
     {
       "iso3": "TUV",
@@ -472,6 +472,17 @@
       "whatIsElected": "Cámara de la Asamblea (21 escaños)",
       "source": "Electoral Commission of Dominica",
       "sourceUrl": "https://www.gov.dm",
+      "checkedAt": "2026-11-24"
+    },
+    {
+      "iso3": "BTN",
+      "name": "Bután",
+      "date": "2028-01-01",
+      "dateStatus": "limite_legal",
+      "type": "Legislativas (Asamblea Nacional)",
+      "whatIsElected": "Asamblea Nacional (47 escaños)",
+      "source": "Election Commission of Bhutan",
+      "sourceUrl": "https://www.ecb.bt",
       "checkedAt": "2026-11-24"
     }
   ]
